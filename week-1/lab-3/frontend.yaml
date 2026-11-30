@@ -1,0 +1,33 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-template
+data:
+  default.conf.template: |
+    server {
+      listen 80;
+      location / { proxy_pass ${BACKEND_URL}; }
+    }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: frontend}
+  template:
+    metadata:
+      labels: {app: frontend}
+    spec:
+      containers:
+        - name: frontend
+          image: nginx:1.28.0-alpine
+          envFrom:
+            - configMapRef: {name: frontend-settings}
+          volumeMounts:
+            - {name: template, mountPath: /etc/nginx/templates}
+      volumes:
+        - name: template
+          configMap: {name: frontend-template}
