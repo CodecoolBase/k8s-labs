@@ -39,7 +39,7 @@ Use these sections in this order. Section headings other than the fixed ones sho
 [Next: Lab N+1](../lab-N+1/README.md)
 ```
 
-Number steps continuously across the step groups. The last lab of a week links back to the week overview instead of a next lab.
+Number steps continuously across the step groups. The last lab of a week has no next link; it ends with the reminder to destroy the cluster, as [Lab 6](lab-6/README.md) does.
 
 ## Draw the change in Mermaid
 
