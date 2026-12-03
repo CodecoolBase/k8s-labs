@@ -11,6 +11,8 @@ Run [Setup](#setup) first, then work through the six labs in order on the same c
 5. [Lab 5 · Test what “internal” actually means](lab-5/README.md)
 6. [Lab 6 · Allow the frontend and block direct calls from the test Pod](lab-6/README.md)
 
+[Write your own lab](FORMAT.md)
+
 ## If a command is unclear
 
 Give your AI assistant this guide and point it to the lab and step number. Paste just the command you're stuck on, including any lines it continues onto. Ask for an explanation before you run it.
