@@ -24,7 +24,7 @@ Suppose the team forgets to create the ConfigMap in the test cluster. Kubernetes
 
 Try deploying the frontend before creating that ConfigMap. Kubernetes can accept the Deployment even though it can't start the frontend container with the missing setting. Look at the Pod events to see the difference between “the Deployment exists” and “the app started.”
 
-Then create the missing ConfigMap. You won't edit the image or recreate the Deployment. When you make a request through nginx, look for the backend Pod's name in the response. That's how you'll know the frontend didn't just start; it also reached the backend.
+Then create the missing ConfigMap. You won't edit the image or recreate the Deployment. When you make a request through nginx, look for the backend Pod's name in the response: it shows that the frontend started and reached the backend.
 
 ## Before Lab 3
 

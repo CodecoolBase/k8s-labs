@@ -92,7 +92,7 @@ flowchart TB
 
 ### After setup
 
-Setup creates just two lab Pods: `test-client` and `backend`. In this example neither lands on worker 2. That node can still run EKS system Pods or other workloads. Kubernetes decides where the lab Pods actually land.
+Setup creates just two lab Pods: `test-client` and `backend`. In this example neither lands on worker 2. That node can still run EKS system Pods or other workloads. Kubernetes decides where the lab Pods land.
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#e0edff","primaryTextColor":"#172554","primaryBorderColor":"#2563eb","clusterBkg":"#f3f6fb","clusterBorder":"#64748b","lineColor":"#475569"}}}%%

@@ -119,7 +119,7 @@ flowchart TB
    kubectl -n k8s-lab expose deployment backend --port=8080 --target-port=8080
    ```
 
-   Expect `service/backend exposed`. The next request checks whether the Service actually reaches the backend.
+   Expect `service/backend exposed`. The next request checks whether the Service reaches the backend.
 
 4. **Call it by name.** `wget` still runs inside `test-client`, where `backend` now resolves to the Service. `-qO-` prints just the response body, and `-T 5` sets a five-second network timeout.
 
